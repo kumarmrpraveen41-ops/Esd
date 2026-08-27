@@ -1,0 +1,49 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Outer Shield / Emblem Outline -->
+    <path
+        android:fillColor="#151A2E"
+        android:pathData="M54,20 L84,36 L84,68 L54,88 L24,68 L24,36 Z" />
+
+    <path
+        android:strokeColor="#FF5722"
+        android:strokeWidth="2.5"
+        android:pathData="M54,20 L84,36 L84,68 L54,88 L24,68 L24,36 Z" />
+
+    <!-- Fire / Booster Wings -->
+    <path
+        android:pathData="M34,60 L24,68 L28,52 Z"
+        android:fillColor="#FF3D00" />
+    <path
+        android:pathData="M74,60 L84,68 L80,52 Z"
+        android:fillColor="#FF3D00" />
+
+    <!-- Center Lightning Bolt (Booster Power) -->
+    <path android:pathData="M57,28 L37,55 L52,55 L47,78 L71,49 L55,49 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="40"
+                android:startY="28"
+                android:endX="70"
+                android:endY="78"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#00E5FF" />
+                <item android:offset="0.45" android:color="#FFD600" />
+                <item android:offset="1.0" android:color="#FF6D00" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Speed Lines / Spark Accent -->
+    <path
+        android:strokeColor="#00E5FF"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:pathData="M48,25 L54,22 L60,25" />
+</vector>
+

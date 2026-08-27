@@ -1,0 +1,7 @@
+{
+  "name": "FF Booster",
+  "description": "High-performance Free Fire game booster and low-latency optimizer powered by Shizuku no-root system control.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
